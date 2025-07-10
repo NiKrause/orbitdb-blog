@@ -1,9 +1,14 @@
 # Orbit-DB Decentralized Blog
+
+### Attention: This project is on hold: Following issues:
+- OrbitDB crashes in browser when adding, deleting posts - OrbitDB bug under investigation with OrbitDB team
+- OrbitDB 
+
 ## Features
 - Create your own decentralized blog with your own decentralized identity (currently only Metamask is supported).
+- No blockchain - Only Peer-To-Peer between browsers!
 - Add other identities to allow writing/admin permissions to the blog.
-- Upload images to IPFS as attachments for the post.
-- Images stored anywhere on IPFS can be embedded inside markdown using IPFS CID instead of filename.
+- Images stored on local-first IPFS can be embedded inside markdown using IPFS CID instead of filename.
 - (Roadmap) Pin image CIDs and OrbitDB CIDs on Aleph-IM / Ar-Weave.
 - (Roadmap) Uploaded images can be minted as NFT and sold on the integrated marketplace.
 - (Roadmap) Running a Puppeteer-JS headless browser inside mobile app / or the project inside React-Native headless JS.
@@ -19,6 +24,7 @@
 - Use Node 18.x.
 - Clone this repository.
 - Run ``yarn``.
+- Choose latest webpack 3 if you get ask by yarn!
 - Create .env file with the following contents to configure your OrbitDB blog:
 ```
 TITLE=Welcome to MyBlog
@@ -81,6 +87,7 @@ DB_NAME=myblog01
 - Store profile information under ID.
 
 ## Nice to Haves
+- Export 
 - DNS website - fallback HTML website in case my browser isn't online.
 
 #### Difficulties & Discoveries

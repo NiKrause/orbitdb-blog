@@ -10,11 +10,12 @@ export const startIPFS = async (_options) => {
       EXPERIMENTAL: { pubsub: true },
       preload: { "enabled": false },
       config: {
-        Bootstrap: ['/ip4/65.21.180.203/tcp/4001/p2p/12D3KooWQEaozT9Q7GS7GHEzsVcpAmaaDmjgfH5J8Zba1YoQ4NU3'], 
+        Bootstrap: ['/ip4/127.0.0.1/tcp/9091/ws/p2p/12D3KooWQpeSaj6FR8SpnDzkESTXY5VqnZVWNUKrkqymGiZTZbW2'],
+        // Bootstrap: ['/ip4/65.21.180.203/tcp/4001/p2p/12D3KooWQEaozT9Q7GS7GHEzsVcpAmaaDmjgfH5J8Zba1YoQ4NU3'], 
         Addresses: {
           Swarm: [
-            '/dns6/ipfs.le-space.de/tcp/9091/wss/p2p-webrtc-star',
-            '/dns4/ipfs.le-space.de/tcp/9091/wss/p2p-webrtc-star',
+            // '/dns6/ipfs.le-space.de/tcp/9091/wss/p2p-webrtc-star',
+            // '/dns4/ipfs.le-space.de/tcp/9091/wss/p2p-webrtc-star',
           ]
         },
       }
