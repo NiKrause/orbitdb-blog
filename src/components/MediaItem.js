@@ -10,15 +10,21 @@ const MediaItem = (props) => {
     const MAX_BYTES = 100024000
 
     useEffect(() => {
+        let cancelled = false
         log.action("requesting media item of of media feed from ipfs ",props?.item?.payload?.value?.meta)
         const loadData = async () => {
             const _imgData = await loadImgURL(props.store.ipfs,
                   props.item.payload.value.content,
                   props.item.payload.value?.meta?.mimeType, MAX_BYTES);
-            setImgData(_imgData)
+            if (!cancelled) {
+                setImgData(_imgData)
+            }
         }
         loadData()
-    }, []);
+        return () => {
+            cancelled = true
+        }
+    }, [props.store.ipfs, props.item.payload.value.content]);
 
     const makeDefaultPhoto = async () => {
       log.action(`making this cid default photo for the post ${props.store.currentMediaFeed.id} `,props.item.hash)

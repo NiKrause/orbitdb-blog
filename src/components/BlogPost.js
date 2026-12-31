@@ -128,7 +128,7 @@ const BlogPost = (props) => {
         <ReactMarkdown components={{ChakraUIRenderer, img: getOrbitImageComponent } }>{props.store.currentPost?.body}</ReactMarkdown>
 
         {
-          media?.map((item,i) => (<MediaItem key={i} item={item} store={store} />))
+          media?.map((item) => (<MediaItem key={item.hash} item={item} store={props.store} />))
         }
 
         <Divider />
